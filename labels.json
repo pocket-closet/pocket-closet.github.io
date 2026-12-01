@@ -37,6 +37,14 @@
     { "id": "terra",        "name": "Terra",        "color": "#D8B060", "added": "launch" },
     { "id": "aesthetic",    "name": "Aesthetic",    "color": "#7088E0", "added": "launch" },
     { "id": "whimsy",       "name": "Whimsy",       "color": "#E07098", "added": "launch" },
-    { "id": "glow",         "name": "Glow",         "color": "#8FC460", "added": "launch" }
+    { "id": "glow",         "name": "Glow",         "color": "#8FC460", "added": "launch" },
+    { "id": "rosy",         "name": "Rosy",         "color": "#7A8FE0", "added": "3.0" },
+    { "id": "curious",      "name": "Curious",      "color": "#E89A4C", "added": "3.0" },
+    { "id": "airy",         "name": "Airy",         "color": "#E8735A", "added": "3.0" },
+    { "id": "refined",      "name": "Refined",      "color": "#5F95B5", "added": "3.0" },
+    { "id": "eerie",        "name": "Eerie",        "color": "#8CBF6A", "added": "3.0" },
+    { "id": "amusing",      "name": "Amusing",      "color": "#E8805E", "added": "3.0" },
+    { "id": "ethereal",     "name": "Ethereal",     "color": "#5DB89A", "added": "3.0" },
+    { "id": "lively",       "name": "Lively",       "color": "#E87A92", "added": "3.0" }
   ]
 }
